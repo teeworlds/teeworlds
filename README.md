@@ -39,6 +39,9 @@ Installing dependencies
     # Fedora
     sudo dnf install @development-tools cmake gcc-c++ git freetype-devel pnglite-devel python3 SDL2-devel wavpack-devel
     
+    # openSUSE
+    sudo zypper install gcc gcc-c++ make cmake git freetype2-devel SDL2-devel Mesa-libGL-devel pnglite-devel wavpack-devel python3
+    
     # Arch Linux (doesn't have pnglite in its repositories)
     sudo pacman -S --needed base-devel cmake freetype2 git python sdl2 wavpack
     
@@ -78,8 +81,9 @@ The following options can be passed to the `cmake ..` command line (between the
 
 `-GNinja`: Use the Ninja build system instead of Make. This automatically
 parallelizes the build and is generally **faster**. (Needs `sudo apt install
-ninja-build` on Debian, `sudo dnf install ninja-build` on Fedora, and `sudo
-pacman -S --needed ninja` on Arch Linux.)
+ninja-build` on Debian, `sudo dnf install ninja-build` on Fedora, `sudo
+pacman -S --needed ninja` on Arch Linux, and `sudo zypper install ninja` on
+SLES and openSUSE.)
 
 `-DDEV=ON`: Enable debug mode and disable some release mechanics. This leads to
 **faster** builds.
@@ -98,6 +102,9 @@ Installing dependencies
     
     # Fedora
     sudo dnf install bam gcc-c++ git freetype-devel pnglite-devel python3 SDL2-devel wavpack-devel
+    
+    # openSUSE
+    sudo zypper install bam gcc gcc-c++ make git freetype2-devel SDL2-devel Mesa-libGL-devel pnglite-devel wavpack-devel python3
     
     # Arch Linux (doesn't have pnglite in its repositories)
     sudo pacman -S --needed base-devel bam freetype2 git python sdl2 wavpack
