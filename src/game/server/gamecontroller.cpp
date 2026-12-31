@@ -706,7 +706,7 @@ void IGameController::Snap(int SnappingClient)
 		pGameData->m_GameStateEndTick = Server()->Tick()-m_GameStartTick-TIMER_END*Server()->TickSpeed()+m_GameStateTimer;
 		break;
 	case IGS_GAME_RUNNING:
-		// not effected
+		// not affected
 		break;
 	}
 	if(m_SuddenDeath)
@@ -777,7 +777,7 @@ void IGameController::Tick()
 				break;
 			case IGS_WARMUP_GAME:
 			case IGS_GAME_RUNNING:
-				// not effected
+				// not affected
 				break;
 			}
 		}
@@ -800,7 +800,7 @@ void IGameController::Tick()
 			case IGS_GAME_RUNNING:
 			case IGS_END_MATCH:
 			case IGS_END_ROUND:
-				// not effected
+				// not affected
 				break;
  			}
 		}
